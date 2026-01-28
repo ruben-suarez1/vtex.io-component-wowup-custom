@@ -1,0 +1,88 @@
+### SublimeText ###
+*.sublime-workspace
+
+### OSX ###
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear on external disk
+.Spotlight-V100
+.Trashes
+
+### Windows ###
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# App specific
+node_modules/
+docs/_book/
+.tmp
+.idea
+npm-debug.log
+.build/
+lib
+dist
+build
+lerna-debug.log
+yarn-error.log
+*.orig
+
+# Dependencias / caches
+node_modules/
+.pnp/
+.pnp.cjs
+.pnpm-store/
+.npm/
+.yarn/*
+!.yarn/releases/
+!.yarn/plugins/
+!.yarn/sdks/
+!.yarn/versions/
+
+# Builds y herramientas comunes
+dist/
+build/
+lib/
+.out/
+out/
+storybook-static/
+coverage/
+.eslintcache
+.cache/
+.parcel-cache/
+.turbo/
+.next/
+.vite/
+.vtex/
+
+# Test tooling
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+test-results/
+
+# Logs y miscelánea
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log
+*.orig
+
+# Entornos / IDE
+.env
+.env.*
+.vscode/
+.idea/
